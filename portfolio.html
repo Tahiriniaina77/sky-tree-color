@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Découvrez nos réalisations en peinture intérieure et extérieure. Avant/après de nos chantiers : maisons, appartements, façades.">
+    <meta name="keywords" content="réalisations peinture, avant après, chantiers peinture, portfolio peintre">
+    <title>Portfolio | Sky&Tree Color - Nos réalisations en peinture</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="logo">Sky&Tree<span>Color</span></a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+            <i class="fas fa-bars"></i>
+        </button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="about.html">À propos</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="portfolio.html" class="active">Portfolio</a></li>
+            <li><a href="blog.html">Actualité</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section class="page-hero">
+        <div class="container">
+            <h1>Ils nous ont fait confiance</h1>
+            <p>Découvrez nos réalisations en images</p>
+        </div>
+    </section>
+
+    <section class="portfolio-filters">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Tous</button>
+                <button class="filter-btn" data-filter="interior">Intérieur</button>
+                <button class="filter-btn" data-filter="exterior">Extérieur</button>
+                <button class="filter-btn" data-filter="renovation">Rénovation</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="portfolio-gallery">
+        <div class="container">
+            <div class="gallery-grid" id="galleryGrid">
+                <!-- Portfolio items will be filtered via JS -->
+                <div class="gallery-item" data-category="interior">
+                    <img src="https://images.unsplash.com/photo-1598928506311-c55ded91a20c?w=400" alt="Rénovation salon haussmannien" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Salon haussmannien</h4>
+                        <p>Paris 16e - Peinture intérieure</p>
+                        <span class="gallery-badge">Avant/après</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="exterior">
+                    <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=400" alt="Façade rénovée" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Façade complète</h4>
+                        <p>Lyon 6e - Peinture extérieure</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="interior">
+                    <img src="https://images.unsplash.com/photo-1577140917170-285929fb55b7?w=400" alt="Chambre moderne" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Chambre contemporaine</h4>
+                        <p>Bordeaux - Peinture intérieure</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="renovation">
+                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=400" alt="Cuisine rénovée" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Cuisine complète</h4>
+                        <p>Nantes - Rénovation</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="exterior">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=400" alt="Maison individuelle façade" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Maison individuelle</h4>
+                        <p>Versailles - Façade complète</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="interior">
+                    <img src="https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?w=400" alt="Bureau design" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Bureau design</h4>
+                        <p>La Défense - Peinture intérieure</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials-video">
+        <div class="container">
+            <h2 class="section-title">Ils témoignent</h2>
+            <div class="video-grid">
+                <div class="video-card">
+                    <div class="video-placeholder">
+                        <i class="fas fa-play-circle"></i>
+                        <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=400" alt="Témoignage client" loading="lazy">
+                    </div>
+                    <h3>Rénovation complète à Paris</h3>
+                    <p>"Un travail remarquable, je recommande sans hésiter !"</p>
+                </div>
+                <div class="video-card">
+                    <div class="video-placeholder">
+                        <i class="fas fa-play-circle"></i>
+                        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=400" alt="Témoignage client" loading="lazy">
+                    </div>
+                    <h3>Façade à Lyon</h3>
+                    <p>"Professionnels et à l'écoute, résultat impeccable."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-banner">
+        <div class="container">
+            <h2>Vous aussi, donnez vie à votre projet</h2>
+            <p>Contactez-nous pour un devis gratuit et sans engagement</p>
+            <a href="contact.html" class="btn btn-primary btn-large">Demander un devis</a>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>Sky&Tree Color</h4>
+                <p>Artisans peintres depuis 2010, nous allions savoir-faire traditionnel et innovations écologiques.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Liens rapides</h4>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="about.html">À propos</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="blog.html">Actualité</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Nos services</h4>
+                <ul>
+                    <li><a href="services.html#interior">Peinture intérieure</a></li>
+                    <li><a href="services.html#exterior">Peinture extérieure</a></li>
+                    <li><a href="services.html#renovation">Rénovation complète</a></li>
+                    <li><a href="services.html#advice">Conseils personnalisés</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <p><i class="fas fa-phone"></i> 01 23 45 67 89</p>
+                <p><i class="fas fa-envelope"></i> contact@skyandtreecolor.fr</p>
+                <p><i class="fas fa-map-marker-alt"></i> 12 rue des Artisans, 75001 Paris</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Sky&Tree Color. Tous droits réservés.</p>
+        </div>
+    </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

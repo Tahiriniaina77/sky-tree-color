@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contactez Sky&Tree Color pour un devis gratuit. Peinture intérieure et extérieure. Réponse sous 24h. Tél: 01 23 45 67 89.">
+    <meta name="keywords" content="contact peintre, devis peinture, demande de devis, artisan peintre">
+    <title>Contact | Sky&Tree Color - Devis gratuit en 24h</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="logo">Sky&Tree<span>Color</span></a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+            <i class="fas fa-bars"></i>
+        </button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="about.html">À propos</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="blog.html">Actualité</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section class="page-hero">
+        <div class="container">
+            <h1>Parlons de votre projet</h1>
+            <p>Réponse sous 24h, devis gratuit et sans engagement</p>
+        </div>
+    </section>
+
+    <section class="contact-section">
+        <div class="container contact-grid">
+            <div class="contact-form-container">
+                <h2>Envoyez-nous un message</h2>
+                <form id="contactForm" class="contact-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <input type="text" placeholder="Nom complet" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Email" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <input type="tel" placeholder="Téléphone">
+                        </div>
+                        <div class="form-group">
+                            <select>
+                                <option value="">Type de projet</option>
+                                <option>Peinture intérieure</option>
+                                <option>Peinture extérieure</option>
+                                <option>Rénovation complète</option>
+                                <option>Conseil colorimétrique</option>
+                                <option>Autre</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" placeholder="Adresse du chantier (optionnel)">
+                    </div>
+                    <div class="form-group">
+                        <textarea rows="5" placeholder="Décrivez votre projet... (surface, pièces, contraintes spécifiques)"></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox"> J'accepte d'être recontacté pour mon projet
+                        </label>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Envoyer la demande</button>
+                </form>
+            </div>
+            <div class="contact-info-container">
+                <div class="contact-info-card">
+                    <h3>Nos coordonnées</h3>
+                    <div class="contact-detail">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <strong>Téléphone</strong>
+                            <p><a href="tel:0123456789">01 23 45 67 89</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-detail">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <strong>Email</strong>
+                            <p><a href="mailto:contact@skyandtreecolor.fr">contact@skyandtreecolor.fr</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-detail">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <strong>Adresse</strong>
+                            <p>12 rue des Artisans<br>75001 Paris</p>
+                        </div>
+                    </div>
+                    <div class="contact-detail">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <strong>Horaires</strong>
+                            <p>Lundi - Vendredi : 8h00 - 18h00<br>Samedi : sur rendez-vous</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="intervention-zone">
+                    <h3><i class="fas fa-map-pin"></i> Zone d'intervention</h3>
+                    <p>Nous intervenons dans un rayon de 50 km autour de Paris, ainsi que dans les grandes villes suivantes :</p>
+                    <ul>
+                        <li>Paris et petite couronne</li>
+                        <li>Lyon et métropole</li>
+                        <li>Bordeaux</li>
+                        <li>Nantes</li>
+                        <li>Lille</li>
+                    </ul>
+                    <p class="small">Hors zone ? Contactez-nous, nous étudions les déplacements.</p>
+                </div>
+
+                <div class="emergency-contact">
+                    <h3><i class="fas fa-calendar-check"></i> Besoin d'une réponse rapide ?</h3>
+                    <a href="tel:0123456789" class="btn btn-secondary btn-block">
+                        <i class="fas fa-phone"></i> Appeler maintenant
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="map-section">
+        <div class="container">
+            <h2 class="section-title">Nous trouver</h2>
+            <div class="map-container">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2624.9916256937595!2d2.292292615509614!3d48.85837007928747!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e66e2964e34e2d%3A0x8ddca9ee380ef7e0!2sTour%20Eiffel!5e0!3m2!1sfr!2sfr!4v1640000000000!5m2!1sfr!2sfr" 
+                    width="100%" 
+                    height="400" 
+                    style="border:0; border-radius: 16px;" 
+                    allowfullscreen="" 
+                    loading="lazy"
+                    title="Carte de localisation Sky&Tree Color">
+                </iframe>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>Sky&Tree Color</h4>
+                <p>Artisans peintres depuis 2010, nous allions savoir-faire traditionnel et innovations écologiques.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Liens rapides</h4>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="about.html">À propos</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="blog.html">Actualité</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Nos services</h4>
+                <ul>
+                    <li><a href="services.html#interior">Peinture intérieure</a></li>
+                    <li><a href="services.html#exterior">Peinture extérieure</a></li>
+                    <li><a href="services.html#renovation">Rénovation complète</a></li>
+                    <li><a href="services.html#advice">Conseils personnalisés</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <p><i class="fas fa-phone"></i> 01 23 45 67 89</p>
+                <p><i class="fas fa-envelope"></i> contact@skyandtreecolor.fr</p>
+                <p><i class="fas fa-map-marker-alt"></i> 12 rue des Artisans, 75001 Paris</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Sky&Tree Color. Tous droits réservés. | <a href="#">Mentions légales</a> | <a href="#">Politique de confidentialité</a></p>
+        </div>
+    </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
